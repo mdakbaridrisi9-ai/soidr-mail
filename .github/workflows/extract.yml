@@ -1,4 +1,5 @@
-name: Extract ZIP on GitHub
+
+name: Extract Solid Re Email ZIP
 
 on:
   workflow_dispatch:
@@ -11,21 +12,20 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout Repository
         uses: actions/checkout@v4
 
       - name: Extract ZIP
         run: |
           mkdir -p extracted
-          unzip -o untitled.zip -d extracted/
+          unzip -o "solid-re-email-main.zip" -d extracted/
 
-      - name: Save extracted files
+      - name: Commit Extracted Files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add extracted/
-          git commit -m "Extract ZIP files" || echo "No changes"
+          git commit -m "Extract Solid Re Email Project" || echo "No changes to commit"
 
-      - name: Push changes
+      - name: Push to GitHub
         run: git push
-        
