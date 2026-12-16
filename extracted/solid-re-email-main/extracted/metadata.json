@@ -1,0 +1,6 @@
+{
+  "name": "Soidr Mail",
+  "description": "Full-stack installable email platform for @idr.ir with real SMTP/IMAP delivery, WebSocket notifications, AI writing tools, and admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
